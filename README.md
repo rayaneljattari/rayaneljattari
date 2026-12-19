@@ -13,6 +13,7 @@ I build small company networks at home, harden them, attack them, and write up w
 <a href="https://www.linkedin.com/in/rayan-el-jattari-41a6353a2"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 <a href="mailto:rayan.eljattari07@gmail.com"><img src="https://img.shields.io/badge/Email-rayan.eljattari07%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 <a href="https://github.com/rayaneljattari/enterprise-security-homelab"><img src="https://img.shields.io/badge/Homelab-161b22?style=for-the-badge&logo=github&logoColor=white" alt="Homelab"></a>
+<a href="https://rayaneljattari.surge.sh"><img src="https://img.shields.io/badge/Journal-rayaneljattari.surge.sh-3fb950?style=for-the-badge&logo=hashnode&logoColor=white" alt="Journal"></a>
 <img src="https://img.shields.io/badge/Antwerp%2C_Belgium-1f6feb?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Antwerp, Belgium">
 <img src="https://img.shields.io/badge/Open_to-junior_roles-2ea043?style=for-the-badge&logo=handshake&logoColor=white" alt="Open to junior roles">
 
@@ -22,7 +23,7 @@ I build small company networks at home, harden them, attack them, and write up w
 
 <br>
 
-**Jump to:** 🧭 [At a glance](#-at-a-glance) · 🛡️ [Projects](#%EF%B8%8F-projects) · 🧪 [Home lab](#-home-lab-stack) · 🧰 [Toolbox](#-toolbox) · 🗺️ [Roadmap](#%EF%B8%8F-roadmap)
+**Jump to:** 🧭 [At a glance](#-at-a-glance) · 📓 [Journal](#-journal) · 🛡️ [Projects](#%EF%B8%8F-projects) · 🧪 [Home lab](#-home-lab-stack) · 🧰 [Toolbox](#-toolbox) · 🗺️ [Roadmap](#%EF%B8%8F-roadmap)
 
 </div>
 
@@ -41,6 +42,18 @@ I build small company networks at home, harden them, attack them, and write up w
 | 🗣️ **Languages** | Dutch · English · French · Arabic |
 
 I'm most interested in where security meets the business: working out what an organisation actually needs to protect, finding where it's weak, and turning that into advice people can act on. Every project here is written up with that in mind.
+
+---
+
+## 📓 Journal
+
+I write down what I build, what breaks and what I learn: **[rayaneljattari.surge.sh](https://rayaneljattari.surge.sh)**
+
+| Post | About |
+|---|---|
+| [Designing a NIS2-style company network that fits on a MacBook](https://rayaneljattari.surge.sh/journal/homelab-design-on-a-macbook.html) | UTM vs VMware, nftables because pfSense has no ARM64 build, and writing the test plan before building |
+| [Self-hosting my DevOps project: the two bugs that almost broke it](https://rayaneljattari.surge.sh/journal/self-hosting-two-bugs.html) | A Traefik redirect that broke my own form, a missing HSTS header, and Docker going down after the deadline |
+| [Securing a company network in EVE-NG](https://rayaneljattari.surge.sh/journal/securing-a-company-network-eve-ng.html) | VLANs, 802.1X and testing from the attacker side |
 
 ---
 
